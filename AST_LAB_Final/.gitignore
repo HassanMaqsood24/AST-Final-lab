@@ -1,0 +1,12 @@
+# Maven build output (keep reports/cucumber-report.html tracked!)
+part-a-cucumber/target/
+
+# Node / Cypress
+node_modules/
+part-b-cypress/cypress/videos/
+
+# macOS / IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
